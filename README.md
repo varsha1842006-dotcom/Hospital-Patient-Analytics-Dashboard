@@ -24,5 +24,6 @@ This project focuses on analyzing hospital patient data using Tableau.
 # Key Insights
 The dashboard helps explore patient demographics, department-wise billing, and patient distribution.
 
-# Dashboard Preview
-Coming soon.
+## Dashboard Preview
+
+![Hospital Dashboard](Hospital_Dashboard.png)
